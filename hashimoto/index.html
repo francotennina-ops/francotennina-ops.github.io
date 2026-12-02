@@ -41,7 +41,55 @@
 
     .hero {
       text-align: center;
-      padding: 65px 0 35px;
+      padding: 32px 0 12px;
+    }
+
+    .hero > .container {
+      max-width: 1100px;
+    }
+
+    .hero-stage {
+      position: relative;
+      display: grid;
+      place-items: center;
+      min-height: 540px;
+      padding: 52px 32px;
+      border-radius: 22px;
+      overflow: hidden;
+      isolation: isolate;
+      background: #eadfd6;
+    }
+
+    .hero-stage::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(rgba(245, 244, 241, 0.25), rgba(245, 244, 241, 0.34)),
+        url("tiroides.png") center center / cover no-repeat;
+    }
+
+    .hero-card {
+      width: 100%;
+      max-width: 650px;
+      padding: 38px 32px 30px;
+      background: rgba(255, 253, 249, 0.89);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      border-radius: 18px;
+      box-shadow: 0 12px 38px rgba(48, 38, 30, 0.12);
+    }
+
+    .hero-card .eyebrow {
+      margin-bottom: 18px;
+    }
+
+    .hero-card h1 {
+      margin-bottom: 20px;
+    }
+
+    .hero-card .subtitle {
+      margin-bottom: 18px;
     }
 
     .eyebrow {
@@ -171,7 +219,32 @@
 
     @media (max-width: 600px) {
       .hero {
-        padding-top: 42px;
+        padding: 16px 0 6px;
+      }
+
+      .hero > .container {
+        width: 94%;
+      }
+
+      .hero-stage {
+        min-height: 0;
+        padding: 34px 12px;
+        border-radius: 16px;
+      }
+
+      .hero-card {
+        padding: 27px 16px 22px;
+        border-radius: 14px;
+        background: rgba(255, 253, 249, 0.93);
+      }
+
+      .hero-card .eyebrow {
+        font-size: 12px;
+        letter-spacing: 1px;
+      }
+
+      .hero-card h1 {
+        font-size: clamp(26px, 7.4vw, 33px);
       }
 
       h1 {
@@ -205,55 +278,43 @@
 
   <header class="hero">
     <div class="container">
+      <div class="hero-stage">
+        <div class="hero-card">
+          <div class="eyebrow">
+            CONSULTA ENDOCRINOLÓGICA ESPECIALIZADA
+          </div>
 
-      <div class="eyebrow">
-        CONSULTA ENDOCRINOLÓGICA ESPECIALIZADA
+          <h1>
+            Tiroiditis de Hashimoto y síntomas persistentes
+          </h1>
+
+          <p class="subtitle">
+            ¿Tenés Hashimoto y seguís con cansancio, niebla mental
+            o sueño no reparador, incluso cuando tus análisis
+            tiroideos están en rango?
+          </p>
+
+          <p style="
+            font-size: 17px;
+            font-weight: 600;
+            color: #284b43;
+            line-height: 1.6;
+            margin: 20px auto;
+          ">
+            Atención presencial en Buenos Aires<br>
+            Teleconsultas nacionales e internacionales
+          </p>
+
+          <a
+            class="button"
+            href="https://wa.me/5491164551615?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20por%20Hashimoto%20y%20s%C3%ADntomas%20persistentes."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            SOLICITAR TURNO
+          </a>
+        </div>
       </div>
-
-      <h1>
-        Tiroiditis de Hashimoto y síntomas persistentes
-      </h1>
-
-      <p class="subtitle">
-        ¿Tenés Hashimoto y seguís con cansancio, niebla mental
-        o sueño no reparador, incluso cuando tus análisis
-        tiroideos están en rango?
-      </p>
-
-      <p style="
-        font-size: 17px;
-        font-weight: 600;
-        color: #284b43;
-        line-height: 1.6;
-        margin: 20px auto;
-      ">
-        Atención presencial en Buenos Aires<br>
-        Teleconsultas nacionales e internacionales
-      </p>
-
-      <a
-        class="button"
-        href="https://wa.me/5491164551615?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20por%20Hashimoto%20y%20s%C3%ADntomas%20persistentes."
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        SOLICITAR TURNO
-      </a>
-
-<img
-  src="tiroides.png"
-  alt="Ilustración anatómica de la glándula tiroides"
-  style="
-    display: block;
-    width: 100%;
-    height: auto;
-    margin: 26px auto 0;
-    border-radius: 18px;
-  "
-  fetchpriority="high"
-  decoding="async"
->
-
     </div>
   </header>
 
