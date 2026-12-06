@@ -17,11 +17,11 @@
     }
 
     :root {
-      --background: #f7f0e8;
-      --background-light: #fbf7f2;
-      --text: #21131f;
-      --secondary: #454b4d;
-      --line: #c9a88f;
+      --background: #f4f2ed;
+      --background-light: #faf9f6;
+      --text: #213c37;
+      --secondary: #52635e;
+      --line: #b7c3bb;
       --white: #ffffff;
     }
 
@@ -33,7 +33,7 @@
       font-family: Arial, Helvetica, sans-serif;
       background:
         radial-gradient(circle at 20% 10%, rgba(255,255,255,.75), transparent 35%),
-        linear-gradient(135deg, #f9f3ec, #f2e8de);
+        linear-gradient(135deg, #faf9f6, #e9ede7);
       color: var(--text);
       line-height: 1.6;
     }
@@ -62,7 +62,7 @@
       font-size: 13px;
       font-weight: 700;
       margin-bottom: 25px;
-      color: #5e4a58;
+      color: #52635e;
     }
 
     h1 {
@@ -135,7 +135,7 @@
       font-size: 12px;
       font-weight: 700;
       margin-bottom: 15px;
-      color: #6a5261;
+      color: #526d63;
     }
 
     h2 {
@@ -160,7 +160,7 @@
 
     .service {
       padding: 32px 0;
-      border-bottom: 1px solid rgba(120, 95, 80, .35);
+      border-bottom: 1px solid rgba(82, 109, 99, .35);
     }
 
     .service h3 {
@@ -180,8 +180,8 @@
  .credentials {
   padding: 60px 0;
   background: rgba(255,255,255,.27);
-  border-top: 1px solid rgba(120, 95, 80, .2);
-  border-bottom: 1px solid rgba(120, 95, 80, .2);
+  border-top: 1px solid rgba(82, 109, 99, .2);
+  border-bottom: 1px solid rgba(82, 109, 99, .2);
 }
 
     .credential-grid {
@@ -209,7 +209,7 @@
     /* HASHIMOTO */
 
     .hashimoto-box {
-      border: 1px solid rgba(100,70,85,.25);
+      border: 1px solid rgba(82,109,99,.28);
       border-radius: 28px;
       padding: 55px;
       background: rgba(255,255,255,.32);
@@ -253,9 +253,9 @@
 
     footer {
       text-align: center;
-      border-top: 1px solid rgba(120,95,80,.25);
+      border-top: 1px solid rgba(82,109,99,.25);
       padding: 35px 20px;
-      color: #6c6569;
+      color: #52635e;
       font-size: 14px;
     }
 
@@ -287,7 +287,7 @@
 
       .credential {
         padding: 20px 0;
-        border-bottom: 1px solid rgba(120,95,80,.25);
+        border-bottom: 1px solid rgba(82,109,99,.25);
       }
 
       .hashimoto-box {
@@ -328,7 +328,7 @@
   object-fit: cover;
   object-position: center top;
   border-radius: 28px;
-  box-shadow: 0 20px 60px rgba(40, 25, 35, 0.12);
+  box-shadow: 0 20px 60px rgba(33, 60, 55, 0.12);
 }@media (max-width: 760px) {
 
   .hero-grid {
@@ -373,7 +373,7 @@
   gap: 12px;
   margin-top: 26px;
   padding: 14px 20px;
-  border: 1px solid rgba(100,70,85,.25);
+  border: 1px solid rgba(82,109,99,.28);
   border-radius: 16px;
   text-decoration: none;
   color: var(--text);
@@ -390,31 +390,37 @@
   width: 23px;
   height: 23px;
   flex: 0 0 23px;
-  color: #6a5261;
+  color: #526d63;
 }
 .international-arrow { margin-left: 12px; font-size: 20px; }
 .international { padding: 95px 0 0; scroll-margin-top: 25px; }
 .international-box {
-  border: 1px solid rgba(100,70,85,.25);
+  border: 1px solid #213c37;
   border-radius: 28px;
   padding: 55px;
-  background: rgba(255,255,255,.32);
+  background: #213c37;
+  color: #f5f2e9;
 }
 .international-box h2 {
   font-size: clamp(32px, 4.2vw, 50px);
   line-height: 1.1;
   margin-bottom: 18px;
 }
-.international-box p { color: var(--secondary); font-size: 18px; max-width: 850px; }
+.international-box p { color: #d2ded7; font-size: 18px; max-width: 850px; }
 .international-features {
   list-style: none;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px 30px;
   margin: 28px 0;
+  border-top: 1px solid #526d63;
+  padding-top: 24px;
 }
-.international-features li { display: flex; align-items: center; gap: 12px; color: var(--secondary); }
-.international-box .international-note { font-size: 14px; margin-top: 20px; }
+.international-features li { display: flex; align-items: center; gap: 12px; color: #e3ebe5; }
+.international-features svg { color: #b6c8bb; }
+.international-box .button-primary { background: #f4f2ed; color: #213c37; }
+.international-box .button-primary:focus-visible { outline: 2px solid #f4f2ed; outline-offset: 5px; }
+.international-box .international-note { color: #b6c8bb; font-size: 14px; margin-top: 20px; }
 @media (max-width: 760px) {
   .international { padding: 70px 0 0; }
   .international-box { padding: 35px 25px; }
