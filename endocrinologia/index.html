@@ -420,6 +420,9 @@
 .international-features svg { color: #b6c8bb; }
 .international-box .button-primary { background: #f4f2ed; color: #213c37; }
 .international-box .button-primary:focus-visible { outline: 2px solid #f4f2ed; outline-offset: 5px; }
+.international-box .button-secondary { border-color: #d2ded7; color: #f4f2ed; }
+.international-box .button-secondary:hover { background: rgba(244,242,237,.12); }
+.international-box .button-secondary:focus-visible { outline: 2px solid #f4f2ed; outline-offset: 5px; }
 .international-box .international-note { color: #b6c8bb; font-size: 14px; margin-top: 20px; }
 @media (max-width: 760px) {
   .international { padding: 70px 0 0; }
@@ -688,9 +691,14 @@ En casos seleccionados, puede incorporarse un programa complementario de regulac
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.4-5A9 9 0 1 1 21 11.5Z"/></svg><span>Inquiries in English and Spanish</span></li>
         </ul>
 
-        <a class="button button-primary"
-           href="https://wa.me/5491164551615?text=Hello%2C%20I%20would%20like%20to%20request%20an%20international%20endocrinology%20consultation."
-           target="_blank" rel="noopener noreferrer">Request a consultation</a>
+        <div class="buttons">
+          <a class="button button-primary"
+             href="https://wa.me/5491164551615?text=Hello%2C%20I%20would%20like%20to%20request%20an%20international%20endocrinology%20consultation."
+             target="_blank" rel="noopener noreferrer">Request a consultation</a>
+          <a class="button button-secondary" lang="es"
+             href="https://wa.me/5491164551615?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20internacional%20de%20endocrinolog%C3%ADa."
+             target="_blank" rel="noopener noreferrer">Solicitar consulta internacional</a>
+        </div>
 
         <p class="international-note">Consultation availability, language arrangements and prescription requirements are confirmed individually according to the patient's location and applicable regulations.</p>
       </div>
