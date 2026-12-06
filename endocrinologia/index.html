@@ -438,6 +438,41 @@
   .international-arrow { margin-left: auto; }
 }
 
+
+/* MARCO EDITORIAL DEL RETRATO */
+.portrait-frame {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: 400px;
+}
+
+.portrait-frame::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  z-index: -1;
+  border: 1px solid rgba(82, 109, 99, .22);
+  border-radius: 38px;
+  background: linear-gradient(145deg, #faf9f6, #f0f2ec);
+  box-shadow: 0 18px 48px rgba(33, 60, 55, .10);
+  pointer-events: none;
+}
+
+.hero-photo .portrait-frame img {
+  display: block;
+  max-width: 100%;
+  box-shadow: none;
+}
+
+@media (max-width: 760px) {
+  .portrait-frame { max-width: 320px; }
+  .portrait-frame::before {
+    inset: -7px;
+    border-radius: 31px;
+  }
+}
+
 </style>
 
   <script type="application/ld+json">
@@ -522,8 +557,9 @@ href="https://wa.me/5491164551615?text=Hola%2C%20quisiera%20solicitar%20un%20tur
       </div>
 
       <div class="hero-photo">
-        <img
-src="/fran.png"          alt="Dr. Franco Tennina, médico endocrinólogo">
+        <div class="portrait-frame">
+          <img src="/fran.png" alt="Dr. Franco Tennina, médico endocrinólogo">
+        </div>
       </div>
 
     </div>
