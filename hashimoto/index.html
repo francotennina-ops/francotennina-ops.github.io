@@ -230,6 +230,37 @@
       .button { transition: none; }
       .button:hover { transform: none; }
     }
+    /* CONTACTO INTERNACIONAL */
+    .international-contact {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: fit-content;
+      max-width: 100%;
+      margin: 12px auto 0;
+      color: var(--secondary);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.5;
+      text-decoration: none;
+    }
+    .international-contact span {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .international-contact svg {
+      width: 17px;
+      height: 17px;
+      flex: 0 0 17px;
+    }
+    .international-contact .external-arrow {
+      width: 12px;
+      height: 12px;
+      flex-basis: 12px;
+    }
+    .international-contact:hover { color: var(--text); }
+
   </style>
 </head>
 
@@ -271,6 +302,13 @@
             rel="noopener noreferrer"
           >
             SOLICITAR TURNO
+          </a>
+          <a class="international-contact" lang="en"
+             href="https://wa.me/5491164551615?text=Hello%2C%20I%20would%20like%20to%20request%20an%20international%20consultation%20for%20Hashimoto%27s%20thyroiditis%20and%20persistent%20symptoms."
+             target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
+            <span>International patients · Contact in English</span>
+            <svg class="external-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
           </a>
         </div>
       </div>
