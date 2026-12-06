@@ -364,7 +364,74 @@
   .hero-photo img {
     max-width: 400px;
   }
-}</style>
+}
+
+/* INTERNATIONAL PATIENTS */
+.international-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+  padding: 14px 20px;
+  border: 1px solid rgba(100,70,85,.25);
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--text);
+  background: rgba(255,255,255,.27);
+  transition: background .2s ease, border-color .2s ease;
+}
+.international-link:hover {
+  background: rgba(255,255,255,.6);
+  border-color: var(--line);
+}
+.international-link strong { display: block; font-size: 15px; }
+.international-link small { display: block; font-size: 13px; color: var(--secondary); }
+.international-link svg, .international-features svg {
+  width: 23px;
+  height: 23px;
+  flex: 0 0 23px;
+  color: #6a5261;
+}
+.international-arrow { margin-left: 12px; font-size: 20px; }
+.international { padding: 95px 0 0; scroll-margin-top: 25px; }
+.international-box {
+  border: 1px solid rgba(100,70,85,.25);
+  border-radius: 28px;
+  padding: 55px;
+  background: rgba(255,255,255,.32);
+}
+.international-box h2 { margin-bottom: 18px; }
+.international-box p { color: var(--secondary); font-size: 18px; max-width: 850px; }
+.international-english {
+  border-top: 1px solid rgba(120,95,80,.25);
+  margin-top: 30px;
+  padding-top: 30px;
+}
+.international-english h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.2;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+.international-features {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 30px;
+  margin: 28px 0;
+}
+.international-features li { display: flex; align-items: center; gap: 12px; color: var(--secondary); }
+.international-box .international-note { font-size: 14px; margin-top: 20px; }
+@media (max-width: 760px) {
+  .international { padding: 70px 0 0; }
+  .international-box { padding: 35px 25px; }
+  .international-features { grid-template-columns: 1fr; }
+  .international-link { width: 100%; }
+  .international-arrow { margin-left: auto; }
+}
+
+</style>
 
   <script type="application/ld+json">
   {
@@ -399,11 +466,11 @@
         </h1>
 
         <div class="hero-subtitle">
-          Médico endocrinólogo
+          Médico especialista en Endocrinología
         </div>
 
         <p class="hero-description">
-          Atención presencial en Belgrano y Liniers (CABA), y teleconsultas en todo el país.
+          Atención presencial en Belgrano y Liniers (CABA). Teleconsultas nacionales e internacionales.
         </p>
 
         <div class="buttons">
@@ -434,6 +501,16 @@ href="https://wa.me/5491164551615?text=Hola%2C%20quisiera%20solicitar%20un%20tur
     Ver opiniones en Google
   </a>
 </p>
+
+        <a class="international-link" href="#international-patients" lang="en">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
+          <span>
+            <strong>International patients</strong>
+            <small>Online endocrinology consultations</small>
+          </span>
+          <span class="international-arrow" aria-hidden="true">↓</span>
+        </a>
+
       </div>
 
       <div class="hero-photo">
@@ -512,8 +589,6 @@ src="/fran.png"          alt="Dr. Franco Tennina, médico endocrinólogo">
 
       </div>
 
-    </div>
-
   </section>
 
 
@@ -545,7 +620,7 @@ En casos seleccionados, puede incorporarse un programa complementario de regulac
   </a>
 </div>
 
-
+      </div>
     </div>
 
   </section>
@@ -598,6 +673,35 @@ En casos seleccionados, puede incorporarse un programa complementario de regulac
 
     </div>
 
+  </section>
+
+
+  <section class="international" id="international-patients" aria-labelledby="international-title">
+    <div class="container">
+      <div class="international-box">
+        <div class="section-label" lang="en">International patients</div>
+        <h2 id="international-title">Consultas internacionales</h2>
+        <p>Atención endocrinológica online para pacientes del exterior, con un abordaje personalizado y basado en la evidencia.</p>
+
+        <div class="international-english" lang="en">
+          <h3>International endocrinology consultations</h3>
+          <p>Personalized, evidence-based medical care for thyroid disorders, Hashimoto's thyroiditis, obesity, diabetes and other endocrine conditions.</p>
+
+          <ul class="international-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg><span>Online medical consultations</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Flexible scheduling across time zones</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg><span>International payment options</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.4-5A9 9 0 1 1 21 11.5Z"/></svg><span>Inquiries in English and Spanish</span></li>
+          </ul>
+
+          <a class="button button-primary"
+             href="https://wa.me/5491164551615?text=Hello%2C%20I%20would%20like%20to%20request%20an%20international%20endocrinology%20consultation."
+             target="_blank" rel="noopener noreferrer">Request a consultation</a>
+
+          <p class="international-note">Consultation availability, language arrangements and prescription requirements are confirmed individually according to the patient's location and applicable regulations.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
 
@@ -658,7 +762,7 @@ href="https://wa.me/5491164551615?text=Hola%2C%20quisiera%20solicitar%20un%20tur
     TELECONSULTAS
   </strong>
 
-  Atención online en todo el país
+  Atención online en Argentina y el exterior
 
   <div class="buttons" style="justify-content:center; margin-top:25px;">
     <a
@@ -669,6 +773,7 @@ href="https://wa.me/5491164551615?text=Hola%2C%20quisiera%20solicitar%20un%20tur
     </a>
   </div>
 </div>
+    </div>
   </section>
 
 
