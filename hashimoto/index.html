@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,12 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="canonical" href="https://francotennina.com/hashimoto/">
+  <link rel="alternate" hreflang="es" href="https://francotennina.com/hashimoto/">
+  <link rel="alternate" hreflang="en" href="https://francotennina.com/hashimoto/en/">
+  <link rel="alternate" hreflang="x-default" href="https://francotennina.com/hashimoto/">
 
   <title>Hashimoto y síntomas persistentes | Dr. Franco Tennina</title>
 
   <meta name="description" content="Consulta especializada en tiroiditis de Hashimoto y síntomas persistentes. Evaluación hormonal, autoinmune, nutricional y psicofisiológica con seguimiento individualizado.">
 
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://francotennina.com/hashimoto/">
   <meta property="og:title" content="Hashimoto y síntomas persistentes | Dr. Franco Tennina">
   <meta property="og:description" content="Evaluación endocrinológica especializada de síntomas persistentes en Hashimoto. Identificación de factores modificables, intervenciones individualizadas y seguimiento clínico.">
@@ -261,10 +265,23 @@
     }
     .international-contact:hover { color: var(--text); }
 
+
+    /* SELECTOR DE IDIOMA */
+    .language-nav { width: 90%; max-width: 1100px; margin: 20px auto 0; display: flex; justify-content: flex-end; gap: 12px; align-items: center; font-size: 13px; font-weight: 500; letter-spacing: .06em; color: var(--secondary); }
+    .language-nav a { color: var(--secondary); text-decoration: none; padding: 4px 3px; }
+    .language-nav a:hover { color: var(--text); text-decoration: underline; }
+    .language-nav [aria-current="page"] { font-weight: 700; color: var(--text); border-bottom: 1px solid currentColor; }
+    .language-nav + .hero { padding-top: 12px; }
+
   </style>
 </head>
 
 <body>
+  <nav class="language-nav" aria-label="Idioma">
+    <a href="/hashimoto/" lang="es" hreflang="es" aria-current="page">ES</a>
+    <span aria-hidden="true">·</span>
+    <a href="/hashimoto/en/" lang="en" hreflang="en">EN</a>
+  </nav>
 
   <header class="hero">
     <div class="container">
